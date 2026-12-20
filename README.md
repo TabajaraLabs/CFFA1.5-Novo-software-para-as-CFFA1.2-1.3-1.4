@@ -63,3 +63,7 @@ Tudo foi **simulado antes de ir para a placa**: há simuladores em Python, com 6
 - **CFFA** (hardware, firmware 1.3 e lógica 1.4 originais): Rich Dreher. O material dele está em `original/` como referência.
 - Firmware 1.4/1.5, menu, carregador, gravador, serimg, lógica nova e ferramentas: Tabajara Labs, 2026,
   desenvolvidos com a ajuda do Claude (Anthropic).
+
+## Licença
+
+Conteúdo original sob **CC BY‑NC 4.0**: uso livre, inclusive em outros projetos, **desde que citada a origem (Tabajara Labs)** e **sem fins comerciais**. Detalhes em [`LICENCA.md`](LICENCA.md); texto legal em `LICENSE`. Material de terceiros mantém as licenças originais.
